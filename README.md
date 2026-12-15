@@ -3,7 +3,7 @@
 ## Informacion del proyecto
 - Por Roygher Colmenarez Scaduto
 - Ciclo de DAW
-- Contenido: Programacion y contenido en python
+- Modulo: Programacion
 - Unidad 1
 - Unidad 2
 
