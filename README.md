@@ -36,3 +36,6 @@ El entorno virtual permite gestionar las dependencias del proyecto.
 
 ## Actualizacion del proyecto: 
 proyecto publicado en GitHub.
+
+## Trabajo local 
+Cambios realizados desde VSCodium.
