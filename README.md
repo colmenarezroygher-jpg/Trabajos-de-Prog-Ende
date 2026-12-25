@@ -33,3 +33,6 @@ Para crear el entorno virtual utilizamos el siguiente comando:
 python -m venv .venv
 ```
 El entorno virtual permite gestionar las dependencias del proyecto.
+
+## Actualizacion del proyecto: 
+proyecto publicado en GitHub.
