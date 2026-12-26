@@ -39,3 +39,6 @@ proyecto publicado en GitHub.
 
 ## Trabajo local 
 Cambios realizados desde VSCodium.
+
+## Descripcion de README
+Es el apartado de donde se leera el contenido del proyecto o trabajo
